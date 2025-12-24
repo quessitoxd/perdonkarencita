@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #fff0f6;
+  font-family: "Protest Riot", sans-serif;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+}
+
+img {
+  width: 28rem;
+  height: 28rem;
+  border-radius: 16%;
+  object-fit: cover;
+}
+
+#mensaje {
+  font-size: 3rem;
+  color: #ff7dc0;
+  text-align: center;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+button {
+  padding: 1.2rem 2.5rem;
+  font-size: 2.2rem;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+#btnSi {
+  background-color: #40c057;
+}
+
+#btnNo {
+  background-color: #f03e3e;
+}
